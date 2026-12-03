@@ -83,6 +83,8 @@ const english = {
   hotlineEgypt: "Egypt hotline",
   ksaContact: "KSA unified contact",
   ksaPortal: "KSA portal",
+  officialHub: "Official Linktree",
+  officialEmail: "Official email",
   followTitle: "Follow Us & Official Channels",
   copyright: "© Shajarat Al-Durr Group",
   demo: "Landing page demo",
@@ -385,7 +387,7 @@ function renderBranch() {
     const place = branches[key];
     const card = document.createElement("article");
     card.className = "branch-details regional-card";
-    card.innerHTML = "<h3></h3><p></p><small></small><div class='branch-links'><a dir='ltr'></a><a target='_blank' rel='noopener'></a><a href='#reservation'></a></div>";
+    card.innerHTML = "<h3></h3><p></p><small></small><div class='branch-links'><a dir='ltr'></a><a target='_blank' rel='noopener noreferrer'></a><a href='#reservation'></a></div>";
     card.querySelector("h3").textContent = label(place.name);
     card.querySelector("p").textContent = label(place.address);
     const score = card.querySelector("small");
