@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1c211a">
+  <meta name="description" content="مطعم شجرة الدر، أكل مصري على أصوله بإشراف المؤسس هشام أنس. اكتشف المنيو والفروع وجهّز طلب حجزك.">
+  <title>مطعم شجرة الدر | Shajarat Al-Durr</title>
+  <link rel="icon" href="assets/emblem.png">
+  <link rel="preload" as="image" href="assets/heritage-table.jpg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i="skip">تخطَّ إلى المحتوى</a>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="#top" aria-label="مطعم شجرة الدر | Shajarat Al-Durr">
+        <img src="assets/wordmark-light.png" alt="" width="111" height="64">
+      </a>
+      <nav class="desktop-nav" aria-label="التنقل الرئيسي" data-a="navigation">
+        <a href="#story" data-i="navStory">القصة والتراث</a>
+        <a href="#menu" data-i="navMenu">المنيو</a>
+        <a href="#branches" data-i="navBranches">الفروع</a>
+        <a href="#reservation" data-i="navReserve">الحجز</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="language" dir="ltr" role="group" aria-label="اللغة" data-a="language">
+          <button type="button" data-lang="ar" lang="ar" aria-pressed="true">AR</button>
+          <button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="button button-gold nav-cta" href="#reservation" data-i="book">احجز طاولتك</a>
+        <button type="button" id="open-drawer" class="icon-button menu-toggle" aria-expanded="false" aria-controls="drawer" aria-label="افتح القائمة" data-a="openMenu"><span class="hamburger" aria-hidden="true"></span></button>
+      </div>
+    </div>
+  </header>
+
+  <dialog id="drawer" class="drawer" aria-labelledby="drawer-title">
+    <div class="drawer-content">
+      <div class="drawer-top">
+        <img src="assets/wordmark-light.png" alt="شجرة الدر | Shajarat Al-Durr" width="116" height="67">
+        <button class="icon-button close" type="button" data-close aria-label="إغلاق" data-a="close">×</button>
+      </div>
+      <h2 id="drawer-title" class="visually-hidden" data-i="navigation">التنقل الرئيسي</h2>
+      <nav class="drawer-nav" aria-label="التنقل الرئيسي" data-a="navigation">
+        <a href="#story" data-i="navStory">القصة والتراث</a>
+        <a href="#menu" data-i="navMenu">المنيو</a>
+        <a href="#branches" data-i="navBranches">الفروع</a>
+        <a href="#reservation" data-i="navReserve">الحجز</a>
+      </nav>
+      <a class="button button-gold" href="#reservation" data-i="book">احجز طاولتك</a>
+      <div class="language drawer-language" dir="ltr" role="group" aria-label="اللغة" data-a="language">
+        <button type="button" data-lang="ar" lang="ar" aria-pressed="true">AR</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </dialog>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-frame" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="proof"><span data-i="proof">تقييم 4.8★ من أكثر من 10,987 زائر</span></div>
+          <h1 id="hero-title"><span data-i="heroFirst">سفرة مصرية</span><span class="hero-accent" data-i="heroSecond">على أصولها.</span></h1>
+          <p data-i="heroIntro">من مطبخنا المفتوح إلى طاولتكم. وصفات مصرية أصيلة، على صوت أم كلثوم وفي ضيافة ترحّب بالعيلة كلها.</p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="#reservation" data-i="bookNow">احجز طاولتك الآن</a>
+            <a class="hotline-link" href="tel:17061"><span class="phone-icon" aria-hidden="true">☎</span><span data-i="hotline">الخط الساخن</span><bdi>17061</bdi></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="story" class="section story" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-heading centered">
+          <p class="kicker"><span aria-hidden="true"></span><span data-i="navStory">القصة والتراث</span><span aria-hidden="true"></span></p>
+          <h2 id="story-title" data-i="storyTitle">كرم الضيافة وطعم زمان</h2>
+          <p data-i="founder">أكل مصري على أصوله بإشراف المؤسس هشام أنس – عاشق التراث والمذاق الأصيل</p>
+        </div>
+        <div class="pillars">
+          <article class="pillar">
+            <span class="pillar-icon icon-kitchen" aria-hidden="true"></span>
+            <h3 data-i="pillar1">المطبخ المفتوح والنظافة الفائقة</h3>
+            <p data-i="pillar1Text">شاهدوا أطباقكم وهي تُحضّر أمامكم، من تجهيز المكونات حتى التقديم.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar-icon icon-music" aria-hidden="true">♫</span>
+            <h3 data-i="pillar2">أجواء التراث وأغاني كوكب الشرق</h3>
+            <p data-i="pillar2Text">للسفرة طابعها الخاص، بين تفاصيل الديكور المصري وصوت أم كلثوم.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar-icon icon-dish" aria-hidden="true"></span>
+            <h3 data-i="pillar3">وصفات مصرية بإشراف هشام أنس</h3>
+            <p data-i="pillar3Text">وصفات مصرية متوارثة، يتابع المؤسس إعدادها حفاظًا على مذاقها الأصيل.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar-icon icon-fish" aria-hidden="true"></span>
+            <h3 data-i="pillar4">أسماكنا والطلب المباشر</h3>
+            <p data-i="pillar4Text">تعرّفوا على أسماكنا في الدمام، واطلبوا أطباق شجرة الدر من تطبيقنا الرسمي.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="heritage-quote" aria-labelledby="quote">
+      <div class="wrap">
+        <img src="assets/emblem.png" alt="" width="105" height="33" loading="lazy">
+        <h2 id="quote">حضارة مصر تحضر على مائدتنا، في كل وصفة ومذاق.</h2>
+        <div class="quote-rule" aria-hidden="true"><i></i></div>
+      </div>
+    </section>
+
+    <section id="menu" class="section menu-section" aria-labelledby="menu-title">
+      <div class="wrap">
+        <div class="section-heading with-action">
+          <div>
+            <p class="kicker"><span aria-hidden="true"></span><span data-i="navMenu">المنيو</span></p>
+            <h2 id="menu-title" data-i="menuTitle">من مطبخنا إلى سفرتكم</h2>
+            <p data-i="menuIntro">تصفّحوا مختارات من أطباقنا. يؤكّد الفرع الأسعار والتوافر عند التواصل.</p>
+          </div>
+          <a class="button button-outline selection-link" href="#reservation"><span data-i="selection">اختيارات الحجز</span><span id="selection-count" class="count" aria-live="polite">0</span></a>
+        </div>
+        <div class="menu-toolbar">
+          <div class="menu-tabs" role="tablist" aria-label="أقسام المنيو" data-a="category">
+            <button role="tab" type="button" id="tab-main" aria-controls="menu-panel" aria-selected="true" data-category="main" data-i="mainDishes">الأطباق الرئيسية المصرية</button>
+            <button role="tab" type="button" id="tab-grill" aria-controls="menu-panel" aria-selected="false" tabindex="-1" data-category="grill" data-i="grills">المشويات والطواجن</button>
+            <button role="tab" type="button" id="tab-fish" aria-controls="menu-panel" aria-selected="false" tabindex="-1" data-category="fish" data-i="fish">أسماكنا</button>
+            <button role="tab" type="button" id="tab-dessert" aria-controls="menu-panel" aria-selected="false" tabindex="-1" data-category="dessert" data-i="desserts">الحلويات والمشروبات</button>
+          </div>
+          <div class="menu-filters">
+            <label class="search-field">
+              <span class="search-icon" aria-hidden="true"></span>
+              <span class="visually-hidden" data-i="searchLabel">ابحث في المنيو</span>
+              <input id="menu-search" type="search" placeholder="ابحث عن طبق…" data-p="searchPlaceholder" autocomplete="off" maxlength="80">
+            </label>
+            <label class="select-wrap">
+              <span class="visually-hidden" data-i="filterLabel">صفِّ المنيو حسب الفرع</span>
+              <select id="menu-branch">
+                <option value="" data-i="allBranches">كل الفروع</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <div id="menu-panel" role="tabpanel" aria-labelledby="tab-main">
+          <p id="menu-status" class="visually-hidden" aria-live="polite"></p>
+          <div id="dish-grid" class="dish-grid"></div>
+          <div id="menu-empty" class="menu-empty" hidden>
+            <p id="menu-empty-text"></p>
+            <button class="button button-outline" type="button" id="clear-filters" data-i="clearFilters">إعادة ضبط الفلاتر</button>
+          </div>
+        </div>
+        <div class="full-menus">
+          <span data-i="fullMenu">المنيو الكامل</span>
+          <a href="https://eg.shajarat-aldurr.com/" target="_blank" rel="noopener" data-i="egypt">مصر</a>
+          <a href="https://ksa.shajarat-aldurr.com/" target="_blank" rel="noopener" data-i="saudi">السعودية</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="branches" class="section location-section" aria-labelledby="branches-title">
+      <div class="wrap location-grid">
+        <div class="location-copy">
+          <div class="section-heading">
+            <p class="kicker"><span aria-hidden="true"></span><span data-i="navBranches">الفروع</span></p>
+            <h2 id="branches-title" data-i="branchesTitle">سفرتنا أقرب إليكم</h2>
+            <p data-i="branchesIntro">زورونا في مصر والسعودية. اختاروا الفرع لمعرفة العنوان ورقم الاتصال.</p>
+          </div>
+          <div id="branch-options" class="branch-options" role="group" aria-label="اختيار الفرع" data-a="branchChoice"></div>
+          <article class="branch-details" aria-live="polite">
+            <div class="location-mark" aria-hidden="true"><span></span></div>
+            <div>
+              <h3 id="branch-title"></h3>
+              <p id="branch-address"></p>
+              <div class="branch-links">
+                <a id="branch-phone" href="tel:+20224359142" dir="ltr">+20 2 24359142</a>
+                <a id="branch-map" target="_blank" rel="noopener" data-i="directions">الاتجاهات</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div id="reservation" class="reservation" aria-labelledby="reservation-title">
+          <h2 id="reservation-title" data-i="book">احجز طاولتك</h2>
+          <p class="form-intro" data-i="reserveIntro">جهّزوا طلبكم واتصلوا بالفرع لتأكيد التوافر والحجز.</p>
+          <form id="reservation-form" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="guest-name" data-i="name">الاسم</label>
+                <input id="guest-name" name="name" required autocomplete="name" maxlength="80" placeholder="الاسم الكامل" data-p="namePlaceholder" aria-describedby="name-error">
+                <span id="name-error" class="field-error" hidden></span>
+              </div>
+              <div class="field">
+                <label for="guest-phone" data-i="phone">رقم الهاتف</label>
+                <input id="guest-phone" name="phone" type="tel" required inputmode="tel" autocomplete="tel" dir="ltr" maxlength="24" placeholder="+20" aria-describedby="phone-error">
+                <span id="phone-error" class="field-error" hidden></span>
+              </div>
+              <div class="field">
+                <label for="reservation-branch" data-i="branch">الفرع</label>
+                <div class="select-wrap"><select id="reservation-branch" name="branch" required></select></div>
+              </div>
+              <div class="field">
+                <label for="guest-count" data-i="guests">عدد الضيوف</label>
+                <input id="guest-count" name="guests" type="number" min="1" max="30" step="1" required inputmode="numeric" value="2" aria-describedby="guests-error">
+                <span id="guests-error" class="field-error" hidden></span>
+              </div>
+              <div class="field">
+                <label for="visit-date" data-i="date">التاريخ</label>
+                <input id="visit-date" name="date" type="date" required aria-describedby="date-error">
+                <span id="date-error" class="field-error" hidden></span>
+              </div>
+              <div class="field">
+                <label for="visit-time" data-i="time">الوقت</label>
+                <input id="visit-time" name="time" type="time" required aria-describedby="time-error">
+                <span id="time-error" class="field-error" hidden></span>
+              </div>
+              <div class="field full">
+                <label for="reservation-notes" data-i="notes">ملاحظات (اختياري)</label>
+                <textarea id="reservation-notes" name="notes" rows="2" maxlength="400" placeholder="مثلاً: طاولة للعائلة أو مناسبة خاصة" data-p="notesPlaceholder"></textarea>
+              </div>
+            </div>
+            <div id="selected-dishes" class="selected-dishes" hidden>
+              <h3 data-i="selection">اختيارات الحجز</h3>
+              <ul id="selection-list"></ul>
+              <p id="selection-notice" class="selection-notice" hidden data-i="selectionNotice">تُستبعد اختيارات أسماكنا من ملخص هذا الفرع. يرجى اختيار الدمام لإضافتها.</p>
+            </div>
+            <p id="form-status" class="field-error" role="alert" hidden data-i="formError">يرجى مراجعة الحقول المشار إليها.</p>
+            <button class="button button-gold form-submit" type="submit" data-i="makeRequest">معاينة طلب الحجز</button>
+            <div class="form-call">
+              <span data-i="needHelp">للتأكيد أو الاستفسار</span>
+              <a id="form-call" href="tel:17061" dir="ltr">17061</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="channels" class="section channels-section" aria-labelledby="channels-title">
+      <div class="wrap channels-panel">
+        <div class="channels-copy">
+          <p class="kicker"><span aria-hidden="true"></span><span data-i="officialChannels">التطبيق والقنوات الرسمية</span></p>
+          <h2 id="channels-title" data-i="channelsTitle">شجرة الدر في بيتكم</h2>
+          <p data-i="channelsIntro">اطلبوا من التطبيق الرسمي وتابعوا توصيل الطلب، أو استكشفوا منيو أسماكنا في الدمام.</p>
+          <div class="channel-buttons">
+            <a class="button button-dark" href="https://apps.apple.com/eg/app/shajarat-al-durr/id6764052712" target="_blank" rel="noopener" lang="en" dir="ltr">App Store</a>
+            <a class="button button-dark" href="https://play.google.com/store/apps/details?id=com.app.shajrateldor" target="_blank" rel="noopener" lang="en" dir="ltr">Google Play</a>
+            <a class="button button-outline" href="https://asmakna.shajarat-aldurr.com/" target="_blank" rel="noopener" data-i="fishLink">أسماكنا</a>
+          </div>
+        </div>
+        <div class="channel-art" aria-hidden="true">
+          <div class="channel-arch"><img src="assets/wordmark.png" alt="" width="180" height="104" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" aria-labelledby="faq-title">
+      <div class="wrap faq-grid">
+        <div class="section-heading">
+          <p class="kicker"><span aria-hidden="true"></span><span data-i="faqLabel">قبل زيارتكم</span></p>
+          <h2 id="faq-title" data-i="faqTitle">الأسئلة الشائعة</h2>
+        </div>
+        <div class="faq-items">
+          <details name="faq"><summary data-i="faq1">كيف أحجز طاولة؟</summary><p data-i="answer1">اختاروا الفرع واملؤوا نموذج الحجز لمعاينة الطلب. اتصلوا على 17061 في مصر أو 0115185202 في السعودية لتأكيد الموعد مع فريق المطعم.</p></details>
+          <details name="faq"><summary data-i="faq2">هل المطعم مناسب للعائلات؟</summary><p data-i="answer2">نرحّب بالعائلات. اذكروا عدد الضيوف وأي احتياجات خاصة بالأطفال أو الجلوس عند التواصل مع الفرع.</p></details>
+          <details name="faq"><summary data-i="faq3">هل أستطيع مشاهدة تحضير الأطباق؟</summary><p data-i="answer3">نعم، يتيح المطبخ المفتوح مشاهدة مراحل التحضير. إذا أردتم طاولة قريبة منه، أضيفوا ذلك إلى ملاحظات الحجز.</p></details>
+          <details name="faq"><summary data-i="faq4">كيف أطلب للتوصيل؟</summary><p data-i="answer4">حمّلوا تطبيق شجرة الدر الرسمي وأدخلوا عنوانكم للاطلاع على خيارات التوصيل المتاحة في منطقتكم.</p></details>
+          <details name="faq"><summary data-i="faq5">هل المنيو والأسعار واحدة في كل الفروع؟</summary><p data-i="answer5">تختلف الأسعار وتوافر الأطباق حسب الفرع. راجعوا منيو البلد أو تواصلوا مع الفرع قبل الزيارة للتأكد.</p></details>
+          <details name="faq"><summary data-i="faq6">أين أجد أسماكنا؟</summary><p data-i="answer6">تجدون أسماكنا على طريق الخليج في الدمام. تصفّحوا المنيو من قسم القنوات الرسمية أو اتصلوا على 920017753.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <a class="footer-brand" href="#top" aria-label="مطعم شجرة الدر | Shajarat Al-Durr"><img src="assets/wordmark-light.png" alt="" width="148" height="85" loading="lazy"></a>
+      <nav class="footer-nav" aria-label="روابط سريعة" data-a="quickLinks">
+        <a href="#story" data-i="navStory">القصة والتراث</a>
+        <a href="#menu" data-i="navMenu">المنيو</a>
+        <a href="#branches" data-i="navBranches">الفروع</a>
+        <a href="#reservation" data-i="navReserve">الحجز</a>
+      </nav>
+      <div class="footer-contact">
+        <span data-i="hotlineEgypt">الخط الساخن في مصر</span>
+        <a class="footer-hotline" href="tel:17061" dir="ltr">17061</a>
+        <a href="tel:+966115185202"><span data-i="saudi">السعودية</span> <bdi>0115185202</bdi></a>
+      </div>
+      <div class="footer-bottom">
+        <span data-i="copyright">© مطعم شجرة الدر</span>
+        <span data-i="demo">نسخة تجريبية للعرض</span>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="request-dialog" class="request-dialog" aria-labelledby="request-title" aria-describedby="request-description">
+    <div class="dialog-content">
+      <button class="icon-button close" type="button" data-close aria-label="إغلاق" data-a="close">×</button>
+      <p class="kicker"><span aria-hidden="true"></span><span data-i="preview">معاينة واتساب</span></p>
+      <h2 id="request-title" data-i="requestTitle">ملخّص طلب الحجز</h2>
+      <p id="request-description" data-i="requestDescription">احتفظوا بالملخّص أو شاركوه مع جهة اتصال تختارونها على واتساب. يؤكّد المطعم الحجز عبر الهاتف.</p>
+      <label class="visually-hidden" for="request-text" data-i="requestTitle">ملخّص طلب الحجز</label>
+      <textarea id="request-text" readonly rows="8" wrap="soft"></textarea>
+      <div class="dialog-actions">
+        <a id="request-call" class="button button-gold" href="tel:17061"></a>
+        <button id="copy-request" class="button button-outline" type="button" data-i="copy">نسخ الملخص</button>
+        <a id="share-request" class="button button-outline" target="_blank" rel="noopener noreferrer" data-i="share">مشاركة عبر واتساب</a>
+      </div>
+      <p id="copy-status" class="copy-status" aria-live="polite"></p>
+    </div>
+  </dialog>
+</body>
+</html>
